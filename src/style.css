@@ -1,0 +1,131 @@
+/* Global app styles */
+:root {
+  color-scheme: dark;
+  color: #e2e8f0;
+  background-color: #0f172a;
+  font-family: Inter, Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #app {
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(180deg, #0f172a 0%, #111827 100%);
+}
+
+body {
+  line-height: 1.6;
+}
+
+a {
+  color: #93c5fd;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #bfdbfe;
+}
+
+button, input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.app-shell {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.site-brand {
+  color: #fff;
+  letter-spacing: 0.05em;
+  margin: 0;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.site-nav a {
+  padding: 10px 14px;
+  border-radius: 9999px;
+  border: 1px solid transparent;
+  background-color: rgba(30, 58, 138, 0.16);
+  color: #dbeafe;
+}
+
+.site-nav a.router-link-active,
+.site-nav a:hover {
+  background-color: #1e40af;
+  border-color: #bfdbfe;
+  color: #ffffff;
+}
+
+.page-section {
+  background-color: rgba(30, 41, 59, 0.88);
+  border: 1px solid #334155;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 20px 60px rgba(15, 23, 42, 0.3);
+}
+
+.page-title {
+  margin-top: 0;
+  margin-bottom: 12px;
+  color: #e2e8f0;
+}
+
+.page-copy {
+  margin-top: 0;
+  color: #cbd5e1;
+}
+
+.card-box {
+  background: #111827;
+  border: 1px solid #1e3a8a;
+  border-radius: 16px;
+  padding: 20px;
+  margin-top: 20px;
+  transition: all 0.3s ease;
+}
+
+.card-box:hover {
+  border-color: #3b82f6;
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+}
+
+.input-field,
+.btn {
+  transition: all 0.2s ease;
+}
+
+@media (max-width: 768px) {
+  .site-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .site-nav {
+    width: 100%;
+    justify-content: flex-start;
+  }
+}
